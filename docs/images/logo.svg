@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <circle cx="64" cy="64" r="62" fill="#b71c1c"/>
+  <circle cx="64" cy="64" r="52" fill="#d32f2f"/>
+  <text x="64" y="88" font-family="DejaVu Sans, sans-serif" font-size="76" font-weight="bold" text-anchor="middle" fill="#ffffff">K</text>
+  <path d="M34 30 L94 98 M94 30 L34 98" stroke="#ffffff" stroke-width="7" opacity="0.35"/>
+</svg>

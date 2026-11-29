@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Kill
+GenericName=Kill Frozen Apps
+Comment=Termina aplicaciones congeladas con un clic - Powered by agdala 2026
+Exec=/usr/bin/env python3 /home/master/Escritorio/Kill/kill_app.py
+Icon=kill
+Terminal=false
+Categories=Utility;
+StartupNotify=false
+Actions=KillNow;
+
+[Desktop Action KillNow]
+Name=Cerrar apps congeladas ahora
+Exec=/usr/bin/env python3 /home/master/Escritorio/Kill/kill_app.py --kill-now

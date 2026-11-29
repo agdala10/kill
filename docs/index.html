@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kill — Mata apps congeladas de un solo clic | Linux</title>
+  <meta name="description" content="Kill es una utilidad para Linux (GNOME, Plasma, Cinnamon) que cierra aplicaciones congeladas con un solo clic. Powered by agdala 2026.">
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="brand" href="#hero" aria-label="Kill inicio">
+      <img src="images/logo.svg" alt="Logo de Kill">
+      <span>KILL</span>
+    </a>
+    <nav class="nav-links" aria-label="Navegación principal">
+      <a href="#social">Comunidad</a>
+      <a href="#benefits">Beneficios</a>
+      <a href="#how">Cómo funciona</a>
+      <a href="#download">Descargas</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-small magnetic" href="#download">Descargar</a>
+  </header>
+
+  <main>
+    <!-- 1. HERO -->
+    <section id="hero" class="section hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="dot"></span> Linux · GNOME · Plasma · Cinnamon</div>
+        <h1 class="split" data-split>Mata apps congeladas <em>de un solo clic</em></h1>
+        <p class="lead">Una app ligera que vive en tu bandeja y cierra al instante cualquier programa que dejó de responder. Sin terminal, sin comandos, sin dramas.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary magnetic" href="#download">Descargar para Linux <span aria-hidden="true">↓</span></a>
+          <a class="btn btn-ghost magnetic" href="https://github.com/agdala10/kill" target="_blank" rel="noopener">Ver en GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="command" aria-label="Ejemplo de uso">
+          <span class="prompt">$</span> kill --kill-now <span class="ok">✓ 0 apps colgadas</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-frame">
+          <img src="images/menu.png" alt="Kill mostrándose en el menú principal de Linux">
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. PRUEBA SOCIAL -->
+    <section id="social" class="section">
+      <div class="section-head">
+        <span class="kicker">01 / Comunidad</span>
+        <h2 class="split" data-split>Hecho para gente que ya se cansó de <em>Ctrl+Alt+Supr</em></h2>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong data-count="4">0</strong><span>Escritorios soportados</span></div>
+        <div class="stat"><strong data-count="1">0</strong><span>clic para cerrar</span></div>
+        <div class="stat"><strong data-count="3">0</strong><span>formatos de instalación</span></div>
+        <div class="stat"><strong>2026</strong><span>Powered by agdala</span></div>
+      </div>
+      <div class="quotes">
+        <blockquote>“Por fin una app que hace lo que promete: mata el Firefox colgado sin abrir la terminal.”<cite>— usuario de Plasma</cite></blockquote>
+        <blockquote>“Lo dejé en la bandeja y me olvidé. Cuando algo se congela, doy un clic y listo.”<cite>— usuario de GNOME</cite></blockquote>
+        <blockquote>“El icono aparece en todos mis menús. Detalle que se agradece.”<cite>— usuario de Cinnamon</cite></blockquote>
+      </div>
+    </section>
+
+    <!-- 3. BENEFICIOS -->
+    <section id="benefits" class="section">
+      <div class="section-head">
+        <span class="kicker">02 / Beneficios</span>
+        <h2 class="split" data-split>Todo lo que necesitas, <em>nada que no necesitas</em></h2>
+      </div>
+      <div class="cards">
+        <article class="card"><div class="card-icon">⚡</div><h3>Un clic</h3><p>Clic izquierdo en el icono y se cierran todas las apps congeladas detectadas.</p></article>
+        <article class="card"><div class="card-icon">🖥️</div><h3>Multi-escritorio</h3><p>GNOME, KDE Plasma, Cinnamon y cualquier entorno X11/Linux.</p></article>
+        <article class="card"><div class="card-icon">🪶</div><h3>Ultra ligera</h3><p>Un solo archivo Python. Sin servicios, sin demonios, sin consumo extra.</p></article>
+        <article class="card"><div class="card-icon">🎯</div><h3>Selección manual</h3><p>Elige una ventana específica desde la lista si prefieres cerrar solo esa.</p></article>
+        <article class="card"><div class="card-icon">🔒</div><h3>Simple y transparente</h3><p>Código abierto. Usa /proc o psutil para detectar estados T y D.</p></article>
+        <article class="card"><div class="card-icon">☕</div><h3>Hecha con cariño</h3><p>Powered by agdala 2026. Si te gusta, envía un correo de agradecimiento.</p></article>
+      </div>
+    </section>
+
+    <!-- 4. CÓMO FUNCIONA -->
+    <section id="how" class="section">
+      <div class="section-head">
+        <span class="kicker">03 / Cómo funciona</span>
+        <h2 class="split" data-split>Así de fácil: <em>instala, mira, clic</em></h2>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <span class="step-num">1</span>
+          <div><h3>Instala Kill</h3><p>Elige tu formato: .deb, .rpm, AppImage o Flatpak. El icono se registra en el menú automáticamente.</p></div>
+        </article>
+        <article class="step">
+          <span class="step-num">2</span>
+          <div><h3>Encuentra el icono</h3><p>Aparece como una K roja en tu menú de aplicaciones y en la bandeja del sistema.</p></div>
+          <img class="step-img" src="images/menu.png" alt="Paso 1: Kill en el menú principal">
+        </article>
+        <article class="step">
+          <span class="step-num">3</span>
+          <div><h3>Un clic y listo</h3><p>Kill envía SIGKILL a los procesos en estado stopped o uninterruptible. Las apps colgadas desaparecen.</p></div>
+          <img class="step-img" src="images/killing.png" alt="Paso 2: Kill cerrando aplicaciones congeladas">
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. DESCARGA / INSTALADORES -->
+    <section id="download" class="section">
+      <div class="section-head">
+        <span class="kicker">04 / Descarga</span>
+        <h2 class="split" data-split>Elige tu <em>formato favorito</em></h2>
+      </div>
+      <div class="download-grid">
+        <a class="dl-card magnetic" href="https://github.com/agdala10/kill/releases/latest/download/kill_1.0-1_all.deb">
+          <span class="dl-badge">.deb</span><h3>Debian / Ubuntu / Mint</h3><p>sudo apt install ./kill_1.0-1_all.deb</p><span class="dl-cta">Descargar ↓</span>
+        </a>
+        <a class="dl-card magnetic" href="https://github.com/agdala10/kill/releases/latest/download/Kill-x86_64.AppImage">
+          <span class="dl-badge">.AppImage</span><h3>Portable, sin instalar</h3><p>chmod +x Kill-x86_64.AppImage</p><span class="dl-cta">Descargar ↓</span>
+        </a>
+        <a class="dl-card magnetic" href="https://github.com/agdala10/kill/releases/latest/download/kill-1.0-1.noarch.rpm">
+          <span class="dl-badge">.rpm</span><h3>Fedora / RHEL / openSUSE</h3><p>sudo dnf install kill-1.0-1.noarch.rpm</p><span class="dl-cta">Descargar ↓</span>
+        </a>
+        <a class="dl-card magnetic" href="https://github.com/agdala10/kill/releases/latest/download/Kill.flatpak">
+          <span class="dl-badge">Flatpak</span><h3>Sandbox opcional</h3><p>flatpak install --user Kill.flatpak</p><span class="dl-cta">Descargar ↓</span>
+        </a>
+      </div>
+      <p class="note">¿AppImage y quieres que aparezca en el menú con icono? Ejecuta <code>packaging/appimage/install-menu.sh</code>.</p>
+    </section>
+
+    <!-- 6. PREGUNTAS FREQUENTES -->
+    <section id="faq" class="section">
+      <div class="section-head">
+        <span class="kicker">05 / FAQ</span>
+        <h2 class="split" data-split>Preguntas <em>frecuentes</em></h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">¿Detecta cualquier app congelada? <span>+</span></button>
+          <div class="faq-a"><p>Detecta procesos en estado T (stopped) y D (uninterruptible sleep), que son los estados típicos de una app colgada. Para apps lentas pero aún respondiendo, usa “Select Application...” y cierra la ventana manualmente.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">¿Funciona en Wayland? <span>+</span></button>
+          <div class="faq-a"><p>El icono y el cierre por procesos funcionan en X11. En Wayland, la función “Select Application...” depende de wmctrl; la detección automática sigue funcionando igual.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">¿Necesito sudo o permisos especiales? <span>+</span></button>
+          <div class="faq-a"><p>No. Kill cierra tus propios procesos con tu usuario normal. No instala servicios ni toma permisos de root.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">¿Por qué el AppImage no se añade solo al menú? <span>+</span></button>
+          <div class="faq-a"><p>Por diseño, un AppImage es portable y no modifica tu sistema. Incluye el script <code>install-menu.sh</code> que registra el lanzador y el icono en tu menú cuando quieras.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">¿Quién hizo Kill? <span>+</span></button>
+          <div class="faq-a"><p>Kill fue creado por agdala en 2026. Powered by agdala 2026. Si te gusta, escríbeme a <a href="mailto:aglada.sv@gmail.com">aglada.sv@gmail.com</a>.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. LLAMADO FINAL -->
+    <section id="cta" class="section cta">
+      <div class="cta-glow" aria-hidden="true"></div>
+      <img class="cta-logo" src="images/logo.svg" alt="Logo de Kill">
+      <h2 class="split" data-split>Deja de pelear con apps colgadas</h2>
+      <p>Instálala en 10 segundos. Tu bandeja de sistema te lo va a agradecer.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary magnetic" href="https://github.com/agdala10/kill/releases/latest">Descargar Kill <span aria-hidden="true">↓</span></a>
+        <a class="btn btn-ghost magnetic" href="mailto:aglada.sv@gmail.com?subject=Gracias%20Kill%20-%20aglada%202026">Invita a un café ☕</a>
+      </div>
+      <p class="powered">Powered by <strong>aglada 2026</strong> · <a href="mailto:aglada.sv@gmail.com">aglada.sv@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <a class="brand" href="#hero"><img src="images/logo.svg" alt="Kill"><span>KILL</span></a>
+      <p>App de Linux para cerrar aplicaciones congeladas con un clic.</p>
+      <span class="copyright">© 2026 agdala · Powered by agdala 2026</span>
+    </div>
+  </footer>
+</body>
+</html>

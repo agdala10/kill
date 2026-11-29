@@ -1,0 +1,26 @@
+__pycache__/
+*.pyc
+
+# Binarios generados (se publican en el Release, no en el repo)
+*.deb
+*.rpm
+*.AppImage
+*.flatpak
+
+# Herramientas y temporales de construcción
+packaging/appimage/appimagetool-x86_64.AppImage
+packaging/appimage/AppDir/
+packaging/deb/kill_1.0-1_all/
+packaging/rpm/SOURCES/
+packaging/rpm/BUILD/
+packaging/rpm/RPMS/
+packaging/rpm/SRPMS/
+packaging/rpm/SPECS/
+packaging/rpm/stage/
+packaging/flatpak/build-dir/
+packaging/flatpak/repo/
+
+# Copias de trabajo de flatpak
+packaging/flatpak/kill_app.py
+packaging/flatpak/kill-icon.svg
+packaging/flatpak/kill.png
