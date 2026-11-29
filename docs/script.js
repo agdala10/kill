@@ -15,13 +15,18 @@
             frag.appendChild(document.createTextNode(token));
             return;
           }
+          // Cada palabra va en su propio contenedor para que las letras
+          // (inline-block) no se separen a mitad de palabra al ajustar línea.
+          const word = document.createElement('span');
+          word.className = 'word';
           for (const character of token) {
             const span = document.createElement('span');
             span.className = 'char';
             span.style.setProperty('--i', charIndex++);
             span.textContent = character;
-            frag.appendChild(span);
+            word.appendChild(span);
           }
+          frag.appendChild(word);
         });
       } else if (child.nodeType === Node.ELEMENT_NODE) {
         const clone = child.cloneNode(false);
