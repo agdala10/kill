@@ -137,6 +137,10 @@ em { font-style: normal; color: var(--red); }
 p { color: var(--muted); }
 
 /* SPLIT TEXT animation */
+.split .word {
+  display: inline-block;
+  white-space: nowrap;
+}
 .split .char {
   display: inline-block;
   opacity: 0;
