@@ -146,8 +146,8 @@ sudo apt install python3-gi gir1.2-gtk-3.0 gir1.2-appindicator3-0.1 python3-psut
 ## Sitio web
 
 La documentación visual está en [`docs/`](docs/) y se publica con GitHub Pages en
-**https://agdala10.github.io/kill/**. Si aún no se ve, actívalo en
-`Settings → Pages → Build and deployment → Deploy from a branch → main / docs`. Incluye:
+**https://agdala10.github.io/kill/** (la rama `gh-pages` es un espejo de `docs/`).
+Incluye:
 
 - Fondo de partículas con **three.js**.
 - Efecto **Split Text** letra por letra.
